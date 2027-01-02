@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0014-longest-common-prefix) |
 | [0032-longest-valid-parentheses](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0032-longest-valid-parentheses) |
+| [0345-reverse-vowels-of-a-string](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0856-score-of-parentheses) |
 ## Dynamic Programming
@@ -52,4 +53,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0283-move-zeroes) |
+| [0345-reverse-vowels-of-a-string](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0345-reverse-vowels-of-a-string) |
 <!---LeetCode Topics End-->
