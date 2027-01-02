@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0856-score-of-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -56,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/0345-reverse-vowels-of-a-string) |
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/DevilWizard2205/Leetcode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
